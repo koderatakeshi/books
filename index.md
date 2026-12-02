@@ -19,5 +19,6 @@
 
 ## その他
 
+- [読書中リスト](reading-now.md)
 - [読みたい本リスト](reading-list.md)
 - [積読リスト](tsundoku.md)
